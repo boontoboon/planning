@@ -1,0 +1,112 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  font-family: var(--font-family-base);
+  background: var(--color-bg-default);
+  color: var(--color-text-primary);
+  -webkit-font-smoothing: antialiased;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100dvh;
+  max-width: 480px;
+  margin: 0 auto;
+  background: var(--color-bg-default);
+  box-shadow: 0 0 40px rgba(0,0,0,0.08);
+}
+
+.app-content {
+  flex: 1;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── 하단 탭 바 ── */
+.bottom-nav {
+  display: flex;
+  flex-shrink: 0;
+  height: 60px;
+  border-top: 1px solid var(--color-border-default);
+  background: var(--color-bg-default);
+  padding-bottom: env(safe-area-inset-bottom, 0);
+}
+
+.bottom-nav-btn {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  font-family: var(--font-family-base);
+  background: none;
+  border: none;
+  border-top: 2px solid transparent;
+  cursor: pointer;
+  padding: var(--spacing-2) 0;
+  transition: background 0.12s;
+}
+
+.bottom-nav-btn:hover {
+  background: var(--color-bg-surface);
+}
+
+.bottom-nav-btn--active {
+  border-top-color: var(--color-border-brand);
+}
+
+.bottom-nav-icon {
+  font-size: 20px;
+  line-height: 1;
+}
+
+.bottom-nav-label {
+  font-size: 10px;
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-tertiary);
+}
+
+.bottom-nav-btn--active .bottom-nav-label {
+  color: var(--color-text-brand);
+  font-weight: var(--font-weight-bold);
+}
+
+/* ── 로딩 화면 ── */
+.app--loading {
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: var(--spacing-3);
+}
+
+.loading-logo {
+  font-size: var(--font-size-heading);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-brand-primary);
+  letter-spacing: var(--letter-spacing-heading);
+}
+
+.loading-dots {
+  font-size: var(--font-size-heading-sm);
+  color: var(--color-text-tertiary);
+  animation: blink 1.2s infinite;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.2; }
+}

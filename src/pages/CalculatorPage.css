@@ -1,0 +1,271 @@
+.calc-page {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: var(--color-bg-default);
+}
+
+.calc-header {
+  padding: var(--spacing-4) var(--spacing-5) var(--spacing-2);
+  border-bottom: 1px solid var(--color-border-default);
+  flex-shrink: 0;
+}
+
+.calc-title {
+  font-size: var(--font-size-heading-sm);
+  font-weight: var(--font-weight-bold);
+  letter-spacing: var(--letter-spacing-heading-sm);
+  color: var(--color-text-primary);
+  margin: 0;
+}
+
+.calc-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: var(--spacing-4) var(--spacing-4) var(--spacing-8);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-6);
+}
+
+.calc-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-3);
+}
+
+.calc-section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.calc-section-title {
+  font-size: var(--font-size-body-sm);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-secondary);
+  margin: 0;
+}
+
+.calc-clear {
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-caption);
+  color: var(--color-status-error);
+  background: none;
+  border: 1px solid var(--color-status-error);
+  border-radius: var(--radius-full);
+  padding: 2px var(--spacing-3);
+  cursor: pointer;
+}
+
+/* ── 북마크 ── */
+.bookmark-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-2);
+}
+
+.bookmark-item {
+  display: flex;
+  align-items: center;
+  background: var(--color-bg-surface);
+  border: 1.5px solid var(--color-border-default);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.bookmark-main {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-3);
+  padding: var(--spacing-3);
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-family: var(--font-family-base);
+  text-align: left;
+}
+
+.bookmark-emoji {
+  font-size: 28px;
+  flex-shrink: 0;
+}
+
+.bookmark-name {
+  font-size: var(--font-size-body-sm);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-primary);
+  margin: 0;
+}
+
+.bookmark-en {
+  font-size: var(--font-size-caption);
+  color: var(--color-text-tertiary);
+  margin: 0;
+}
+
+.bookmark-actions {
+  display: flex;
+  border-left: 1px solid var(--color-border-default);
+}
+
+.bookmark-add-calc,
+.bookmark-remove {
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-body-sm);
+  padding: var(--spacing-3) var(--spacing-3);
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--color-text-secondary);
+  transition: background 0.12s;
+}
+
+.bookmark-add-calc:hover { background: var(--color-bg-brand-light); }
+.bookmark-remove { color: var(--color-status-warning); }
+.bookmark-remove:hover { background: var(--color-status-warning-bg); }
+
+/* ── 계산기 아이템 ── */
+.calc-items {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-2);
+}
+
+.calc-item {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+  padding: var(--spacing-3);
+  background: var(--color-bg-surface);
+  border: 1.5px solid var(--color-border-default);
+  border-radius: var(--radius-lg);
+}
+
+.calc-item-emoji { font-size: 22px; flex-shrink: 0; }
+.calc-item-name  {
+  flex: 1;
+  font-size: var(--font-size-body-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-primary);
+}
+
+.calc-item-count-wrap {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.calc-count-btn {
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-body);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-primary);
+  background: var(--color-bg-default);
+  border: none;
+  width: 32px;
+  height: 32px;
+  cursor: pointer;
+  transition: background 0.1s;
+}
+
+.calc-count-btn:hover { background: var(--color-bg-container); }
+
+.calc-count-input {
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-body-sm);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-primary);
+  background: var(--color-bg-surface);
+  border: none;
+  border-left: 1px solid var(--color-border-default);
+  border-right: 1px solid var(--color-border-default);
+  width: 44px;
+  height: 32px;
+  text-align: center;
+  outline: none;
+  -moz-appearance: textfield;
+}
+
+.calc-count-input::-webkit-inner-spin-button,
+.calc-count-input::-webkit-outer-spin-button { -webkit-appearance: none; }
+
+.calc-item-remove {
+  font-size: var(--font-size-caption);
+  color: var(--color-text-tertiary);
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: var(--spacing-1);
+  border-radius: var(--radius-sm);
+  transition: background 0.1s, color 0.1s;
+}
+
+.calc-item-remove:hover {
+  background: var(--color-status-error-bg);
+  color: var(--color-status-error);
+}
+
+/* ── 결과 ── */
+.calc-result {
+  background: var(--color-bg-surface);
+  border: 1.5px solid var(--color-border-default);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+}
+
+.calc-result-title {
+  font-size: var(--font-size-body-sm);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-secondary);
+  margin: 0;
+  padding: var(--spacing-3) var(--spacing-4);
+  border-bottom: 1px solid var(--color-border-default);
+  background: var(--color-bg-container-low);
+}
+
+.calc-result-list {
+  padding: var(--spacing-2) var(--spacing-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-2);
+}
+
+.calc-result-row {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+  padding: var(--spacing-2) 0;
+  border-bottom: 1px solid var(--color-border-default);
+}
+
+.calc-result-row:last-child { border-bottom: none; }
+
+.calc-result-emoji { font-size: 20px; }
+.calc-result-name  { flex: 1; font-size: var(--font-size-body-sm); color: var(--color-text-primary); }
+.calc-result-count {
+  font-size: var(--font-size-body-sm);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-brand);
+}
+
+/* ── 공통 ── */
+.calc-empty {
+  padding: var(--spacing-8) var(--spacing-4);
+  text-align: center;
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-body-sm);
+  background: var(--color-bg-surface);
+  border: 1px dashed var(--color-border-default);
+  border-radius: var(--radius-lg);
+}
+
+.calc-empty-sub {
+  font-size: var(--font-size-caption);
+  color: var(--color-text-tertiary);
+  margin-top: var(--spacing-1);
+}

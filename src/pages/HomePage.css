@@ -1,0 +1,250 @@
+.home-page {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: var(--color-bg-default);
+}
+
+/* ── 헤더 ── */
+.home-header {
+  display: flex;
+  align-items: baseline;
+  gap: var(--spacing-2);
+  padding: var(--spacing-4) var(--spacing-5) var(--spacing-3);
+  background: var(--color-bg-default);
+}
+
+.home-logo {
+  font-size: var(--font-size-heading);
+  font-weight: var(--font-weight-bold);
+  letter-spacing: var(--letter-spacing-heading);
+  color: var(--color-brand-primary);
+  margin: 0;
+  line-height: 1;
+}
+
+.home-logo-sub {
+  font-size: var(--font-size-caption);
+  color: var(--color-text-tertiary);
+}
+
+/* ── 검색 ── */
+.home-search-wrap {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  padding: var(--spacing-2) var(--spacing-4) var(--spacing-3);
+  background: var(--color-bg-default);
+  border-bottom: 1px solid var(--color-border-default);
+}
+
+.home-search-inner {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+  background: var(--color-bg-surface);
+  border: 1.5px solid var(--color-border-default);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-2) var(--spacing-3);
+  transition: border-color 0.15s;
+}
+
+.home-search-inner:focus-within {
+  border-color: var(--color-border-focus);
+}
+
+.home-search-icon {
+  font-size: var(--font-size-body);
+  flex-shrink: 0;
+}
+
+.home-search-input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-body);
+  color: var(--color-text-primary);
+  outline: none;
+}
+
+.home-search-input::placeholder {
+  color: var(--color-text-tertiary);
+}
+
+.home-search-clear {
+  background: none;
+  border: none;
+  color: var(--color-text-tertiary);
+  font-size: var(--font-size-body-sm);
+  cursor: pointer;
+  padding: var(--spacing-1);
+  line-height: 1;
+}
+
+/* ── 본문 ── */
+.home-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: var(--spacing-4) var(--spacing-4) var(--spacing-8);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-6);
+}
+
+.home-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-3);
+}
+
+.home-section-title {
+  font-size: var(--font-size-body-sm);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-secondary);
+  margin: 0;
+  letter-spacing: var(--letter-spacing-body-sm);
+}
+
+/* ── 인기 태그 ── */
+.popular-scroll {
+  display: flex;
+  gap: var(--spacing-2);
+  overflow-x: auto;
+  padding-bottom: var(--spacing-1);
+  scrollbar-width: none;
+}
+
+.popular-scroll::-webkit-scrollbar { display: none; }
+
+.popular-tag {
+  flex-shrink: 0;
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-body-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-primary);
+  background: var(--color-bg-surface);
+  border: 1.5px solid var(--color-border-default);
+  border-radius: var(--radius-full);
+  padding: var(--spacing-1) var(--spacing-3);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.12s, border-color 0.12s;
+}
+
+.popular-tag:hover {
+  background: var(--color-bg-container);
+  border-color: var(--color-border-strong);
+}
+
+/* ── 카테고리 그리드 ── */
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-2);
+}
+
+.category-btn {
+  font-family: var(--font-family-base);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-1);
+  padding: var(--spacing-4) var(--spacing-2);
+  border-radius: var(--radius-lg);
+  border: 1.5px solid var(--color-border-default);
+  background: var(--color-bg-surface);
+  cursor: pointer;
+  transition: background 0.12s, border-color 0.12s;
+}
+
+.category-btn:hover {
+  background: var(--color-bg-container);
+}
+
+.category-btn--active {
+  background: var(--color-bg-brand-light);
+  border-color: var(--color-border-brand);
+}
+
+.category-emoji {
+  font-size: 24px;
+  line-height: 1;
+}
+
+.category-name {
+  font-size: var(--font-size-caption);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-primary);
+}
+
+.category-btn--active .category-name {
+  color: var(--color-text-brand);
+}
+
+/* ── 아이템 그리드 ── */
+.item-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-2);
+}
+
+.item-card {
+  font-family: var(--font-family-base);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-1);
+  padding: var(--spacing-3) var(--spacing-2);
+  border-radius: var(--radius-lg);
+  border: 1.5px solid var(--color-border-default);
+  background: var(--color-bg-surface);
+  cursor: pointer;
+  transition: background 0.12s, transform 0.1s;
+  position: relative;
+}
+
+.item-card:hover {
+  background: var(--color-bg-container);
+  transform: translateY(-1px);
+}
+
+.item-card:active {
+  transform: translateY(0);
+}
+
+.item-card-emoji {
+  font-size: 28px;
+  line-height: 1;
+}
+
+.item-card-name {
+  font-size: var(--font-size-caption);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-primary);
+  text-align: center;
+  word-break: keep-all;
+}
+
+.item-card-output {
+  font-size: 10px;
+  color: var(--color-text-tertiary);
+  position: absolute;
+  top: var(--spacing-1);
+  right: var(--spacing-2);
+}
+
+/* ── 빈 결과 ── */
+.home-empty {
+  text-align: center;
+  padding: var(--spacing-12) var(--spacing-4);
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-body);
+}
+
+.home-empty-sub {
+  font-size: var(--font-size-body-sm);
+  color: var(--color-text-tertiary);
+  margin-top: var(--spacing-1);
+}

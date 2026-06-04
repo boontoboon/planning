@@ -1,0 +1,62 @@
+.card {
+  font-family: var(--font-family-base);
+  border-radius: var(--radius-xl);
+  padding: var(--spacing-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-3);
+}
+
+/* ── Variant: default ─────────────────────────────── */
+.card-default {
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border-default);
+}
+
+/* ── Variant: outlined ────────────────────────────── */
+.card-outlined {
+  background: var(--color-bg-default);
+  border: 1.5px solid var(--color-border-strong);
+}
+
+/* ── Variant: brand ───────────────────────────────── */
+.card-brand {
+  background: var(--color-bg-brand-light);
+  border: 1.5px solid var(--color-border-brand);
+}
+
+/* ── Inner elements ───────────────────────────────── */
+.card-label {
+  font-size: var(--font-size-caption);
+  font-weight: var(--font-weight-medium);
+  letter-spacing: var(--letter-spacing-caption);
+  color: var(--color-text-tertiary);
+  text-transform: uppercase;
+}
+
+.card-brand .card-label {
+  color: var(--color-text-brand);
+}
+
+.card-title {
+  font-size: var(--font-size-heading-sm);
+  line-height: var(--line-height-heading-sm);
+  letter-spacing: var(--letter-spacing-heading-sm);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-primary);
+  margin: 0;
+}
+
+.card-body {
+  font-size: var(--font-size-body-sm);
+  line-height: var(--line-height-body-sm);
+  color: var(--color-text-secondary);
+  margin: 0;
+}
+
+.card-footer {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+  margin-top: var(--spacing-1);
+}

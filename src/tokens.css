@@ -1,0 +1,263 @@
+/* ============================================================
+   Design Tokens — Foundations
+   Source: Figma / ClaudeFigma (node-id: 55-2)
+   Font: Pretendard via jsDelivr CDN
+   ============================================================ */
+
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css');
+
+/* ============================================================
+   Primitive Colors
+   ============================================================ */
+:root {
+  /* Neutral */
+  --color-neutral-0:   #ffffff;
+  --color-neutral-50:  #f8f8f8;
+  --color-neutral-100: #f0f0f0;
+  --color-neutral-150: #ebebeb;
+  --color-neutral-200: #e5e5e5;
+  --color-neutral-250: #d9d9d9;
+  --color-neutral-300: #cccccc;
+  --color-neutral-400: #b8b8b8;
+  --color-neutral-500: #afafaf;
+  --color-neutral-600: #909090;
+  --color-neutral-700: #777777;
+  --color-neutral-800: #666666;
+  --color-neutral-850: #555555;
+  --color-neutral-900: #4b4b4b;
+  --color-neutral-950: #3c3c3c;
+
+  /* Green */
+  --color-green-50:  #f0fce3;
+  --color-green-100: #dffac1;
+  --color-green-200: #d7ffb8;
+  --color-green-300: #a8ed61;
+  --color-green-400: #7eda1c;
+  --color-green-500: #58cc02;
+  --color-green-600: #3f8f01;
+  --color-green-700: #2d6601;
+  --color-green-800: #1e4400;
+  --color-green-900: #112700;
+  --color-green-950: #091400;
+
+  /* Blue */
+  --color-blue-50:  #e8f7fe;
+  --color-blue-100: #d1eefd;
+  --color-blue-200: #a3ddfb;
+  --color-blue-300: #6ccbf9;
+  --color-blue-400: #3dbef7;
+  --color-blue-500: #1cb0f6;
+  --color-blue-600: #0990d4;
+  --color-blue-700: #076fa3;
+  --color-blue-800: #054f74;
+  --color-blue-900: #032e44;
+  --color-blue-950: #021825;
+
+  /* Yellow */
+  --color-yellow-50:  #fffae6;
+  --color-yellow-100: #fff5cc;
+  --color-yellow-200: #ffec99;
+  --color-yellow-300: #ffe066;
+  --color-yellow-400: #ffd433;
+  --color-yellow-500: #ffc700;
+  --color-yellow-600: #cc9f00;
+  --color-yellow-700: #997700;
+  --color-yellow-800: #664f00;
+  --color-yellow-900: #332800;
+  --color-yellow-950: #1a1400;
+
+  /* Purple */
+  --color-purple-50:  #f3ecff;
+  --color-purple-100: #e7d9ff;
+  --color-purple-200: #d0b3ff;
+  --color-purple-300: #b98cff;
+  --color-purple-400: #a570ff;
+  --color-purple-500: #8040ff;
+  --color-purple-600: #6620e6;
+  --color-purple-700: #4d18b3;
+  --color-purple-800: #330f80;
+  --color-purple-900: #1a084d;
+  --color-purple-950: #0d0426;
+
+  /* Pink */
+  --color-pink-50:  #fce8f4;
+  --color-pink-100: #f9d1e9;
+  --color-pink-200: #f3a3d3;
+  --color-pink-300: #ec74bc;
+  --color-pink-400: #e64aa6;
+  --color-pink-500: #cc348d;
+  --color-pink-600: #a02a70;
+  --color-pink-700: #7a1f55;
+  --color-pink-800: #531539;
+  --color-pink-900: #2d0b1e;
+  --color-pink-950: #16050f;
+}
+
+/* ============================================================
+   Semantic Colors — Light Mode (default)
+   ============================================================ */
+:root,
+[data-theme="light"] {
+  /* bg */
+  --color-bg-default:        var(--color-neutral-0);
+  --color-bg-surface:        var(--color-neutral-100);
+  --color-bg-container:      var(--color-neutral-150);
+  --color-bg-container-low:  var(--color-neutral-200);
+  --color-bg-inverse:        var(--color-neutral-950);
+  --color-bg-brand:          var(--color-green-500);
+  --color-bg-brand-light:    var(--color-green-100);
+
+  /* text */
+  --color-text-primary:   var(--color-neutral-950);
+  --color-text-secondary: var(--color-neutral-700);
+  --color-text-tertiary:  var(--color-neutral-500);
+  --color-text-disabled:  var(--color-neutral-300);
+  --color-text-inverse:   var(--color-neutral-0);
+  --color-text-brand:     var(--color-green-600);
+  --color-text-link:      var(--color-blue-500);
+
+  /* border */
+  --color-border-default: var(--color-neutral-200);
+  --color-border-strong:  var(--color-neutral-400);
+  --color-border-brand:   var(--color-green-500);
+  --color-border-focus:   var(--color-blue-500);
+
+  /* brand actions */
+  --color-brand-primary:          var(--color-green-500);
+  --color-brand-primary-hover:    var(--color-green-600);
+  --color-brand-primary-active:   var(--color-green-700);
+  --color-brand-secondary:        var(--color-blue-500);
+  --color-brand-secondary-hover:  var(--color-blue-600);
+
+  /* on */
+  --color-on-brand: var(--color-neutral-0);
+
+  /* status */
+  --color-status-success:    var(--color-green-500);
+  --color-status-success-bg: var(--color-green-100);
+  --color-status-warning:    var(--color-yellow-500);
+  --color-status-warning-bg: var(--color-yellow-100);
+  --color-status-error:      var(--color-pink-500);
+  --color-status-error-bg:   var(--color-pink-100);
+}
+
+/* ============================================================
+   Semantic Colors — Dark Mode
+   ============================================================ */
+[data-theme="dark"] {
+  /* bg */
+  --color-bg-default:        var(--color-neutral-950);
+  --color-bg-surface:        var(--color-neutral-900);
+  --color-bg-container:      var(--color-neutral-850);
+  --color-bg-container-low:  var(--color-neutral-800);
+  --color-bg-inverse:        var(--color-neutral-0);
+  --color-bg-brand:          var(--color-green-500);
+  --color-bg-brand-light:    var(--color-green-900);
+
+  /* text */
+  --color-text-primary:   var(--color-neutral-100);
+  --color-text-secondary: var(--color-neutral-300);
+  --color-text-tertiary:  var(--color-neutral-500);
+  --color-text-disabled:  var(--color-neutral-600);
+  --color-text-inverse:   var(--color-neutral-950);
+  --color-text-brand:     var(--color-green-300);
+  --color-text-link:      var(--color-blue-400);
+
+  /* border */
+  --color-border-default: var(--color-neutral-700);
+  --color-border-strong:  var(--color-neutral-500);
+  --color-border-brand:   var(--color-green-400);
+  --color-border-focus:   var(--color-blue-400);
+
+  /* brand actions */
+  --color-brand-primary:          var(--color-green-400);
+  --color-brand-primary-hover:    var(--color-green-300);
+  --color-brand-primary-active:   var(--color-green-200);
+  --color-brand-secondary:        var(--color-blue-400);
+  --color-brand-secondary-hover:  var(--color-blue-300);
+
+  /* on */
+  --color-on-brand: var(--color-neutral-0);
+
+  /* status */
+  --color-status-success:    var(--color-green-400);
+  --color-status-success-bg: var(--color-green-900);
+  --color-status-warning:    var(--color-yellow-400);
+  --color-status-warning-bg: var(--color-yellow-900);
+  --color-status-error:      var(--color-pink-400);
+  --color-status-error-bg:   var(--color-pink-900);
+}
+
+/* ============================================================
+   Typography
+   ============================================================ */
+:root {
+  --font-family-base: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* font-size */
+  --font-size-display:    64px;
+  --font-size-heading-lg: 48px;
+  --font-size-heading:    32px;
+  --font-size-heading-sm: 19px;
+  --font-size-body-lg:    17px;
+  --font-size-body:       15px;
+  --font-size-body-sm:    14px;
+  --font-size-caption:    13px;
+
+  /* line-height */
+  --line-height-display:    77px;
+  --line-height-heading-lg: 58px;
+  --line-height-heading:    38px;
+  --line-height-heading-sm: 23px;
+  --line-height-body-lg:    23px;
+  --line-height-body:       21px;
+  --line-height-body-sm:    21px;
+  --line-height-caption:    18px;
+
+  /* letter-spacing */
+  --letter-spacing-display:    -1.28px;
+  --letter-spacing-heading-lg: -0.96px;
+  --letter-spacing-heading:     1.7px;
+  --letter-spacing-heading-sm:  1.01px;
+  --letter-spacing-body-lg:     1.01px;
+  --letter-spacing-body:        0.8px;
+  --letter-spacing-body-sm:     0.8px;
+  --letter-spacing-caption:     0.69px;
+
+  /* font-weight */
+  --font-weight-regular: 400;
+  --font-weight-medium:  500;
+  --font-weight-bold:    700;
+}
+
+/* ============================================================
+   Spacing
+   ============================================================ */
+:root {
+  --spacing-1:  4px;
+  --spacing-2:  8px;
+  --spacing-3:  12px;
+  --spacing-4:  16px;
+  --spacing-5:  20px;
+  --spacing-6:  24px;
+  --spacing-7:  28px;
+  --spacing-8:  32px;
+  --spacing-10: 40px;
+  --spacing-12: 48px;
+  --spacing-16: 64px;
+  --spacing-20: 80px;
+  --spacing-24: 96px;
+  --spacing-32: 128px;
+}
+
+/* ============================================================
+   Border Radius
+   ============================================================ */
+:root {
+  --radius-none: 0px;
+  --radius-sm:   4px;
+  --radius-md:   8px;
+  --radius-lg:   12px;
+  --radius-xl:   16px;
+  --radius-full: 9999px;
+}
